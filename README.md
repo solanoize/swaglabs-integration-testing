@@ -1,4 +1,4 @@
-# Swag Labs - Test Automation Project
+# Swag Labs Uhuy - Test Automation Project
 
 Project ini berisi serangkaian skenario pengujian otomatis untuk situs web demo e-commerce [Sauce Demo (Swag Labs)](https://www.saucedemo.com/). Proyek ini dirancang untuk menunjukkan keahlian dalam otomatisasi pengujian web menggunakan Java, Selenium, dan TestNG, yang menjadi portofolio saya sebagai seorang QA Engineer.
 
@@ -28,11 +28,13 @@ Project ini berisi serangkaian skenario pengujian otomatis untuk situs web demo 
 Proyek ini mencakup skenario pengujian untuk fungsionalitas-fungsionalitas utama dari situs Swag Labs.
 
 ### 🧪 Fungsionalitas Login
+
 - `loginSuccessWithValidCredentialTest`: Memverifikasi bahwa pengguna dapat berhasil login dengan kredensial yang valid.
 - `loginFailedWithInvalidUsernameTest`: Memverifikasi bahwa pesan kesalahan yang sesuai ditampilkan saat login dengan username yang salah.
 - `loginFailedWithInvalidPasswordTest`: Memverifikasi bahwa pesan kesalahan yang sesuai ditampilkan saat login dengan password yang salah.
 
 ### 🧪 Fungsionalitas Inventaris
+
 - `addSingleProductToChartTest`: Memverifikasi bahwa satu produk dapat ditambahkan ke keranjang belanja.
 - `addMultipleProdductToChartTest`: Memverifikasi bahwa beberapa produk dapat ditambahkan ke keranjang belanja.
 - `deleteProductFromInventariesPageTest`: Memverifikasi bahwa produk dapat dihapus dari keranjang belanja melalui halaman inventaris.
@@ -77,12 +79,14 @@ swaglabs-test/
 ## Cara Menjalankan Pengujian
 
 **Prasyarat:**
+
 - Java Development Kit (JDK) terinstal
 - Apache Maven terinstal
 
 **Langkah-langkah:**
 
 1.  **Clone Repositori**
+
     ```bash
     git clone <URL_REPOSITORI_ANDA>
     cd swaglabs-test
